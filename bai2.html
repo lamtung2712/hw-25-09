@@ -1,0 +1,16 @@
+<h1 id="main-title">Chào mừng</h1>
+<p class="note">Lưu ý 1</p>
+<p class="note">Lưu ý 2</p>
+<ul>
+  <li>Item A</li>
+  <li>Item B</li>
+</ul>
+
+<script>
+  document.getElementById("main-title").style.color = "red";
+  const notes = document.getElementsByClassName("note");
+  for (let i = 0; i < notes.length; i++) {
+    notes[i].style.color = "blue";
+  }
+  document.querySelectorAll("ul li").forEach(li => li.style.color = "green");
+</script>

@@ -1,0 +1,13 @@
+<button id="countBtn">Click tôi</button>
+<p id="result">Số lần: 0</p>
+
+<script>
+  let count = 0;
+  const btn = document.getElementById("countBtn");
+  const res = document.getElementById("result");
+
+  btn.addEventListener("click", () => {
+    count++;
+    res.textContent = "Số lần: " + count;
+  });
+</script>

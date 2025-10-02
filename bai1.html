@@ -1,0 +1,11 @@
+<p id="greeting">Xin chào!</p>
+<button id="btn">Đổi lời chào</button>
+
+<script>
+  const btn = document.getElementById("btn");
+  const greet = document.getElementById("greeting");
+
+  btn.addEventListener("click", () => {
+    greet.innerText = "Chào mừng bạn đến với JS!";
+  });
+</script>

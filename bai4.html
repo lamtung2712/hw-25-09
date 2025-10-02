@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bài 4 - Storage (LocalStorage)</title>
+</head>
+<body>
+  <input type="text" id="nameInput" placeholder="Nhập tên" />
+  <button id="saveBtn">Lưu</button>
+  <button id="clearBtn">Xóa</button>
+  <p id="display"></p>
+
+  <script>
+    const input = document.getElementById("nameInput");
+    const display = document.getElementById("display");
+    const saveBtn = document.getElementById("saveBtn");
+    const clearBtn = document.getElementById("clearBtn");
+
+
+    const saved = localStorage.getItem("username");
+    if (saved) display.textContent = "Đã lưu: " + saved;
+
+    saveBtn.onclick = () => {
+      localStorage.setItem("username", input.value);
+      display.textContent = "Đã lưu: " + input.value;
+    };
+
+    clearBtn.onclick = () => {
+      localStorage.removeItem("username");
+      display.textContent = "Đã xóa";
+    };
+  </script>
+</body>
+</html>
